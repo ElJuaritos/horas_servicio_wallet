@@ -52,7 +52,7 @@ class UserModel extends Equatable {
       phoneNumber: data['phoneNumber'],
       photoURL: data['photoURL'],
       uid: data['uid'],
-      role: UserRole.fromString(data['role'] ?? 'student'),
+      role: UserRole.fromString(data['role'] ?? 'member'),
       status: UserStatus.fromString(data['status'] ?? 'active'),
       createdAt: (data['createdAt'] as Timestamp?)?.toDate() ?? DateTime.now(),
       updatedAt: (data['updatedAt'] as Timestamp?)?.toDate() ?? DateTime.now(),

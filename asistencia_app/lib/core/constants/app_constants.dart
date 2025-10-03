@@ -8,6 +8,20 @@ class AppConstants {
   static const String usersCollection = 'users';
   static const String attendanceCollection = 'attendance';
   static const String passesCollection = 'passes';
+  static const String digitalPassesCollection = 'digital_passes';
+  static const String passUsersCollection = 'pass_users';
+  static const String dashboardStatsCollection = 'dashboard_stats';
+  
+  // Subcollections
+  static const String userHours = 'user_hours';
+  static const String projectActivities = 'project_activities';
+  
+  // Common fields
+  static const String idField = 'id';
+  static const String createdAtField = 'createdAt';
+  static const String updatedAtField = 'updatedAt';
+  static const String userIdField = 'userId';
+  static const String projectIdField = 'projectId';
   
   // Shared Preferences Keys
   static const String userIdKey = 'user_id';
